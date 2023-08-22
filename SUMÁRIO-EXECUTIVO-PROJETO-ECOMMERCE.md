@@ -7,13 +7,13 @@ O objetivo central deste projeto é criar uma solução tecnológica que revoluc
 ## Principais Características:
 Esta plataforma oferecerá recursos inovadores que transformarão a experiência de comércio eletrônico:
 
-**Carrinho de Compras Interativo: Os consumidores poderão explorar uma variedade de produtos, adicioná-los ao carrinho de compras e personalizar suas escolhas.
+- **Carrinho de Compras Interativo:** Os consumidores poderão explorar uma variedade de produtos, adicioná-los ao carrinho de compras e personalizar suas escolhas.
 
-**Pagamentos Online Seguros: A plataforma permitirá aos usuários efetuarem pagamentos online de forma segura e conveniente, através de métodos de pagamento diversos.
+- **Pagamentos Online Seguros:** A plataforma permitirá aos usuários efetuarem pagamentos online de forma segura e conveniente, através de métodos de pagamento diversos.
 
-**Gerenciamento de Estoque Eficiente: Os vendedores terão acesso a um sistema de gerenciamento de estoque que auxiliará no controle de produtos disponíveis e na atualização em tempo real.
+- **Gerenciamento de Estoque Eficiente:** Os vendedores terão acesso a um sistema de gerenciamento de estoque que auxiliará no controle de produtos disponíveis e na atualização em tempo real.
 
-**Personalização da Experiência: A plataforma oferecerá recomendações de produtos com base no histórico de compras dos clientes, personalizando suas experiências de compra.
+- **Personalização da Experiência:** A plataforma oferecerá recomendações de produtos com base no histórico de compras dos clientes, personalizando suas experiências de compra.
 
 
 ## Conclusão:
