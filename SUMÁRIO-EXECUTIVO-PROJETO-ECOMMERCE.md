@@ -1,5 +1,5 @@
 # Introdução:  
-###  No contexto de uma sociedade cada vez mais conectada, surge a oportunidade de aprimorar a experiência de compra e venda por meio da tecnologia. Nesse sentido, apresentamos a proposta de desenvolvimento de uma Plataforma de E-commerce como projeto final da disciplina de Tecnologia em Desenvolvimento de Software. 
+  No contexto de uma sociedade cada vez mais conectada, surge a oportunidade de aprimorar a experiência de compra e venda por meio da tecnologia. Nesse sentido, apresentamos a proposta de desenvolvimento de uma Plataforma de E-commerce como projeto final da disciplina de Tecnologia em Desenvolvimento de Software. 
 
 Objetivo:
 O objetivo central deste projeto é criar uma solução tecnológica que revolucione a forma como os consumidores realizam compras e os vendedores disponibilizam seus produtos, facilitando o processo de compra e venda por meio de uma plataforma de comércio eletrônico.
