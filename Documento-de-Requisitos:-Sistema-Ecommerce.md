@@ -36,7 +36,7 @@ A transação será segura e criptografada para proteger os dados do usuário.
 Os usuários terão acesso a um histórico de pedidos detalhado.
 Cada pedido exibirá informações como produtos, quantidades, preços e status de entrega.
 ## 3. Requisitos Não Funcionais
-
+------------------------------------------------------------------------------------------------
 ### 3.1 Usabilidade
 
 O sistema será projetado com uma interface intuitiva para facilitar a navegação e uso dos usuários.
@@ -50,16 +50,17 @@ Dados pessoais dos usuários serão mantidos em conformidade com regulamentaçõ
 ### 3.4 Confiabilidade
 
 O sistema estará disponível de forma confiável, minimizando tempo de inatividade não planejado.
-4. Considerações de Conteúdo
-
-4.1 Descrições de Produtos
+## 4. Considerações de Conteúdo
+----------------------------------------------------------------------------------------------------------
+### 4.1 Descrições de Produtos
 
 As descrições de produtos serão completas e informativas, destacando características e benefícios.
-4.2 Imagens de Qualidade
+### 4.2 Imagens de Qualidade
 
 Todas as imagens de produtos serão de alta qualidade e representarão com precisão o produto.
-5. Conclusão
 
+## 5. Conclusão
+----------------------------------------------------------------------------------------------------------
 Este documento de requisitos delineia as especificações para o desenvolvimento de um sistema de E-commerce completo. As funcionalidades abrangem desde a exibição de produtos até o processamento de pagamento e gerenciamento de pedidos. A usabilidade, desempenho e segurança serão componentes essenciais do sistema. O resultado final será uma plataforma de E-commerce eficiente e confiável que oferece uma experiência de compra conveniente e segura aos usuários.
 
 
