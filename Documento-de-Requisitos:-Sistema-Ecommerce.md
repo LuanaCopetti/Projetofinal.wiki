@@ -1,5 +1,5 @@
 1. Introdução
-
+----------------------------------------------------------------------------------------------------------
 1.1 Propósito
 
 Este documento tem como objetivo definir os requisitos funcionais e não funcionais para o desenvolvimento de um sistema de E-commerce. O sistema permitirá aos usuários navegar, selecionar, comprar produtos e gerenciar suas compras de forma eficiente.
@@ -9,6 +9,7 @@ Este documento tem como objetivo definir os requisitos funcionais e não funcion
 O sistema de E-commerce abrangerá desde a exibição de produtos até a finalização da compra e processamento do pedido. Será uma plataforma completa para compras online.
 
 2. Requisitos Funcionais
+------------------------------------------------------------------------------------------------------
 
 2.1 Exibição de Produtos
 
