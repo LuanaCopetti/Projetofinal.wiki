@@ -134,6 +134,6 @@ Este documento descreve as principais classes e suas características para um si
   - RemoverProduto(): Permite aos administradores remover produtos do catálogo.
   - GerarRelatórioVendas(): Gera relatórios de vendas com base em dados históricos de pedidos.
 
-Este é um modelo simplificado das principais classes em um sistema de e-commerce. Lembre-se de que em um projeto real, você pode precisar de mais classes e funcionalidades, dependendo dos requisitos específicos.
+
 
 
