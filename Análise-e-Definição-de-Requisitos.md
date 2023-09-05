@@ -71,20 +71,20 @@ Este documento descreve os requisitos funcionais e não funcionais para o desenv
 - Deve haver um canal de suporte ao cliente para auxiliar em dúvidas e problemas.
 
 ## Diagramas de classe
-Propriedades:
+### Propriedades:
 
 -Nome (string): Nome do cliente.
 -Email (string): Endereço de e-mail do cliente.
 -CarrinhoDeCompras (CarrinhoDeCompras): Representa o carrinho de compras atual do cliente.
 -Pedidos (Lista de Pedido): Mantém um registro dos pedidos feitos pelo cliente.
-Métodos:
+### Métodos:
 
 -CompartilharExperiência(): Permite ao cliente compartilhar experiências ou avaliações de produtos.
 -FazerPedido(): Permite ao cliente criar um novo pedido e adicioná-lo ao histórico de pedidos.
 -AtualizarPerfil(): Permite ao cliente atualizar suas informações de perfil, como nome e endereço.
 -Classe CarrinhoDeCompras:
 
-Propriedades:
+### Propriedades:
 
 -Itens (Lista de ItemCarrinho): Representa os itens no carrinho de compras do cliente.
 -Métodos:
@@ -94,33 +94,33 @@ Propriedades:
 -CalcularTotal(): Calcula o valor total dos itens no carrinho.
 -Classe Pedido:
 
-Propriedades:
+### Propriedades:
 
 -ID (int): Identificador único do pedido.
 -Data (Data): Data e hora em que o pedido foi feito.
 -Itens (Lista de ItemPedido): Lista dos itens no pedido.
 -Total (decimal): O valor total do pedido.
-Métodos:
+### Métodos:
 
 -AdicionarItem(): Permite adicionar um item ao pedido.
 -RemoverItem(): Permite remover um item do pedido.
 -CalcularTotal(): Calcula o valor total do pedido.
 -Classe Produto:
 
-Propriedades:
+### Propriedades:
 -ID (int): Identificador único do produto.
 -Nome (string): Nome do produto.
 -Preço (decimal): Preço do produto.
 -Descrição (string): Descrição detalhada do produto.
 -Classe CategoriaProduto:
 
-Propriedades:
+### Propriedades:
 -ID (int): Identificador único da categoria.
 -Nome (string): Nome da categoria.
 -Produtos (Lista de Produto): Lista dos produtos pertencentes a essa categoria.
 -Classe AvaliaçãoProduto:
 
-Propriedades:
+### Propriedades:
 -ID (int): Identificador único da avaliação.
 -Cliente (Cliente): Cliente que fez a avaliação.
 -Produto (Produto): Produto avaliado.
@@ -128,7 +128,7 @@ Propriedades:
 -Comentário (string): Comentário detalhado sobre o produto.
 -Classe Administração:
 
-Métodos:
+### Métodos:
 -AdicionarProduto(): Permite aos administradores adicionar novos produtos ao catálogo.
 -RemoverProduto(): Permite aos administradores remover produtos do catálogo.
 -GerarRelatórioVendas(): Gera relatórios de vendas com base em dados históricos de pedidos.
